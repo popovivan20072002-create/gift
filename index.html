@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ваш подарок ждёт!</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f7f7f5; min-height: 100vh; display: flex; align-items: flex-start; justify-content: center; padding: 2rem 1rem 3rem; }
+    .page { max-width: 420px; width: 100%; }
+    .gift-icon { width: 72px; height: 72px; background: #EAF3DE; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; }
+    h1 { font-size: 24px; font-weight: 600; color: #1a1a1a; text-align: center; margin-bottom: 10px; }
+    .sub { font-size: 15px; color: #666; text-align: center; line-height: 1.6; margin-bottom: 2rem; }
+    .product-card { background: #fff; border: 1px solid #e8e8e5; border-radius: 14px; padding: 1rem 1.25rem; display: flex; align-items: center; gap: 16px; margin-bottom: 2rem; }
+    .product-img { width: 56px; height: 56px; background: #F1EFE8; border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .product-name { font-size: 15px; font-weight: 600; color: #1a1a1a; margin-bottom: 4px; }
+    .product-price { font-size: 13px; color: #888; }
+    .price-val { color: #3B6D11; font-weight: 600; }
+    .steps { margin-bottom: 1.5rem; }
+    .step { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 1.25rem; }
+    .step-num { width: 30px; height: 30px; border-radius: 50%; background: #EAF3DE; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; color: #3B6D11; flex-shrink: 0; margin-top: 2px; }
+    .step-text { font-size: 15px; color: #1a1a1a; line-height: 1.6; }
+    .step-text span { color: #888; font-size: 13px; display: block; }
+    .timer-block { text-align: center; margin-bottom: 1.5rem; }
+    .timer-label { font-size: 13px; color: #888; margin-bottom: 6px; }
+    .timer { font-size: 28px; font-weight: 600; color: #1a1a1a; letter-spacing: 3px; }
+    .cta-btn { display: block; width: 100%; padding: 15px; background: #3B6D11; color: #fff; border: none; border-radius: 12px; font-size: 16px; font-weight: 600; cursor: pointer; text-align: center; text-decoration: none; margin-bottom: 12px; }
+    .cta-btn:active { opacity: 0.9; }
+    .note { font-size: 12px; color: #aaa; text-align: center; line-height: 1.6; }
+    .divider { border: none; border-top: 1px solid #eee; margin: 1.5rem 0; }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <div class="gift-icon">
+    <svg width="36" height="36" viewBox="0 0 32 32" fill="none">
+      <rect x="4" y="13" width="24" height="16" rx="2" fill="#97C459"/>
+      <rect x="3" y="9" width="26" height="5" rx="1.5" fill="#639922"/>
+      <rect x="14" y="9" width="4" height="20" fill="#3B6D11"/>
+      <path d="M16 9 C16 9 10 8 10 5 C10 3 12 2 14 3 C15 3.5 16 5 16 5" fill="#639922"/>
+      <path d="M16 9 C16 9 22 8 22 5 C22 3 20 2 18 3 C17 3.5 16 5 16 5" fill="#639922"/>
+    </svg>
+  </div>
+
+  <h1>Ваш подарок ждёт!</h1>
+  <p class="sub">Блок быстрой зарядки уже готов к отправке. Осталось сделать одно простое действие.</p>
+
+  <div class="product-card">
+    <div class="product-img">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+        <rect x="6" y="4" width="16" height="20" rx="3" fill="#B4B2A9"/>
+        <rect x="9" y="7" width="10" height="6" rx="1" fill="#888780"/>
+        <path d="M12 17 L14 14 L14 17 L16 14" stroke="#EF9F27" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="11" y="2" width="6" height="2" rx="1" fill="#888780"/>
+      </svg>
+    </div>
+    <div>
+      <div class="product-name">Блок быстрой зарядки</div>
+      <div class="product-price">Стоимость: <span class="price-val">2 990 ₽</span></div>
+    </div>
+  </div>
+
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-text">
+        Оставьте отзыв на Wildberries о вашей покупке
+        <span>Честный отзыв — любые слова, это займёт 2 минуты</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-text">
+        Напишите нам "готово" в Telegram
+        <span>Просто нажмите кнопку ниже</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-text">
+        Получите подарок в течение 2 дней
+        <span>Отправим сразу после подтверждения отзыва</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="timer-block">
+    <div class="timer-label">Предложение действует</div>
+    <div class="timer" id="timer">23:59:47</div>
+  </div>
+
+  <a class="cta-btn" href="https://t.me/ipopov11" target="_blank">Написать "готово" в Telegram</a>
+  <p class="note">Нажимая кнопку, вы переходите в наш Telegram-чат.<br>Подарок отправляем в день получения сообщения.</p>
+
+</div>
+<script>
+  let secs = 23 * 3600 + 59 * 60 + 47;
+  function updateTimer() {
+    if (secs <= 0) return;
+    secs--;
+    const h = Math.floor(secs / 3600);
+    const m = Math.floor((secs % 3600) / 60);
+    const s = secs % 60;
+    document.getElementById('timer').textContent =
+      String(h).padStart(2,'0') + ':' + String(m).padStart(2,'0') + ':' + String(s).padStart(2,'0');
+  }
+  setInterval(updateTimer, 1000);
+</script>
+</body>
+</html>
